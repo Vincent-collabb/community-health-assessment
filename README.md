@@ -1,43 +1,75 @@
-# Community Health Assessment and Programme Planning in Nyandiwa, Siaya County
+# Community Health Assessment and Programme Planning
 
-**Author:** Vincent Otieno  
-**Qualification:** BSc Community Health and Development  
-**Project type:** Field-informed community health assessment and programme-planning portfolio  
-**Study setting:** Nyandiwa, Siaya Township Ward, Alego-Usonga Sub-County, Siaya County, Kenya
+## Project Overview
 
-## Project overview
-This project documents a community health assessment informed by the author's field observations and experience working with community health teams. It describes local health and environmental concerns, identifies access to medicines as the leading community-reported concern, analyses determinants, and proposes a practical, community-linked response.
+This project presents a field-informed community health assessment of Nyandiwa, within Siaya Township Ward, Alego-Usonga Sub-County, Siaya County, Kenya.
 
-The project is not presented as a representative household survey. No household sample, prevalence estimate, population denominator, or measured outcome is invented. Field observations, county-level secondary evidence, and proposed programme targets are distinguished throughout.
+The assessment draws on the author's professional experience in community health, direct observations, and informal consultations with community members and Community Health Promoters (CHPs).
 
-## Repository contents
-- `01-community-profile/` — setting, services, environmental conditions and community health workforce.
-- `02-needs-assessment/` — priority concerns and determinants.
-- `03-prioritisation/` — transparent priority-setting approach.
-- `04-stakeholder-analysis/` — stakeholder roles and engagement.
-- `05-intervention-plan/` — proposed intervention package.
-- `06-logical-framework/` — objectives, outputs, outcomes and assumptions.
-- `07-monitoring-evaluation/` — indicators, data sources and review arrangements.
-- `08-implementation-plan/` — phased implementation schedule and resource headings.
-- `09-final-report/` — consolidated report.
-- `references/` — policy and county planning sources.
-- `data/` — data dictionary and templates; no fabricated household dataset is included.
+It examines local health needs, community health service delivery, access to healthcare, social determinants of health, and opportunities for strengthening community-based health interventions.
 
-## Main community-identified priority
-Access to essential medicines is the leading concern reported by the community in the author's field experience. Residents have described medicine availability challenges at the county referral hospital and purchasing medicines from private pharmacies and chemists using their own money. This creates a financial burden and may interrupt timely treatment.
+## Assessment Scope and Methodology
 
-## Evidence and ethics
-1. **Firsthand field observations** are identified as such and should be validated with dated field notes where available.
-2. **Secondary evidence** is drawn from official county and national sources and is not misrepresented as Nyandiwa-specific measurement.
-3. **Proposed activities, indicators and targets** are programme-planning recommendations, not completed achievements.
-4. No identifiable household or patient information is included.
-5. Any future household data collection should follow informed consent, confidentiality, appropriate county/facility authorisation and relevant research ethics requirements.
+The assessment is informed by:
 
-## Important validation note
-Before treating this as a final empirical report, verify the exact administrative boundary and spelling of the study locality, attach dated field notes, and add any verified facility-level or household-level data that the author actually collected. The report deliberately avoids unsupported population figures and disease prevalence estimates for Nyandiwa.
+- Direct observations from community health practice.
+- Informal, unstructured conversations with residents and Community Health Promoters.
+- Professional experience and engagement in community health activities.
 
-## How to use
-Open `09-final-report/Community_Health_Assessment_Report.docx` for the editable report and `09-final-report/Community_Health_Assessment_Report.md` for the Markdown version. Review the validation checklist at the end of the report before publishing.
+The 2022 community consultations and observations specifically focused on Madede/Yenga village and the CHPs responsible for that community.
 
-## Suggested citation
-Otieno, V. (2026). *Community health assessment and programme planning in Nyandiwa, Siaya County, Kenya*. Unpublished field-informed community health assessment and programme-planning portfolio.
+The assessment is experience-informed and exploratory. It is not a statistically representative household survey or a formal epidemiological study. Findings are presented within the limitations of the available observations and consultations.
+
+## Project Objectives
+
+1. Develop a profile of the selected community.
+2. Identify priority community health needs and underlying determinants.
+3. Examine existing community health structures and service delivery challenges.
+4. Prioritise identified health problems.
+5. Propose appropriate public health interventions.
+6. Develop implementation, monitoring and evaluation frameworks.
+
+## Project Components
+
+1. Community Profile
+2. Community Needs Assessment
+3. Health Problem Prioritisation
+4. Stakeholder Analysis
+5. Intervention Plan
+6. Logical Framework
+7. Monitoring and Evaluation
+8. Implementation Plan
+9. Final Community Health Assessment Report
+
+## Key Areas of Focus
+
+- Malaria prevention and control.
+- Maternal and child health.
+- HIV prevention and care.
+- Teenage pregnancy.
+- Non-communicable diseases, including hypertension and diabetes.
+- Access to medicines and referral services.
+- Community Health Promoter capacity and support.
+- Health literacy and community participation.
+
+## Skills Demonstrated
+
+- Community Health Assessment
+- Public Health Programme Planning
+- Community Engagement
+- Stakeholder Analysis
+- Monitoring and Evaluation
+- Health Research and Data Interpretation
+- Technical Report Writing
+
+## Project Status
+
+Completed project documentation, with geographical and evidentiary limitations acknowledged in the assessment methodology.
+
+## Author
+
+Vincent Otieno
+
+BSc Community Health and Development
+
+Public Health | Community Health | Research | Monitoring and Evaluation
