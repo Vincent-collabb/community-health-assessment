@@ -46,4 +46,8 @@ In development.
 
 ## Author
 
-Community Health and Development | Public Health | Research | Monitoring and Evaluation
+Vincent Otieno
+
+BSc Community Health and Development
+
+Interests: Public Health | Community Health | Research | Monitoring and Evaluation
